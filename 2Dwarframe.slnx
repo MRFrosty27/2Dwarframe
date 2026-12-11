@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="2Dwarframe.vcxproj" Id="0d1e01fe-a292-4fe1-97fe-7a759763b5c9" />
+</Solution>
